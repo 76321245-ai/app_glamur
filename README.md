@@ -3,8 +3,8 @@
 Aplicación móvil y web desarrollada con **Flutter**, conectada mediante una **API REST en PHP** a una base de datos relacional **MySQL / MariaDB**.
 
 ## Acceso en vivo (Oracle Cloud VPS)
-- **Aplicación Web**: https://glamaura.168-138-225-185.sslip.io/glamaura/app/
-- **API Productos (JSON)**: https://glamaura.168-138-225-185.sslip.io/glamaura/api.php?accion=productos
+- **Aplicación Web**: https://glamour-idm.duckdns.org/
+- **API Productos (JSON)**: https://glamour-idm.duckdns.org/glamaura/api.php?accion=productos
 
 ## Cuentas de prueba
 - **Clienta**: `cliente@glamaura.com` / `cliente123`
