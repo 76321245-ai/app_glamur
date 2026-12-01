@@ -1,0 +1,9 @@
+1) Importa glamaura.sql en phpMyAdmin.
+2) Copia api.php a  C:\xampp\htdocs\glamaura\api.php  (o  C:\laragon\www\glamaura\api.php)
+3) Prueba en el navegador:  http://localhost/glamaura/api.php?accion=productos  (debe salir JSON)
+4) En lib/config/api.dart revisa la URL (emulador: 10.0.2.2 | celular: IP de tu PC)
+5) En android/app/src/main/AndroidManifest.xml agrega:
+     <uses-permission android:name="android.permission.INTERNET"/>   (antes de <application>)
+     android:usesCleartextTraffic="true"                            (dentro de <application ...>)
+6) flutter pub get  y  flutter run
+Usuaria demo: demo@glamaura.com / demo123

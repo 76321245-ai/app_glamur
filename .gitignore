@@ -1,0 +1,17 @@
+# Build & tool caches
+glamaura_app/build/
+glamaura_app/.dart_tool/
+glamaura_app/.idea/
+glamaura_app/.flutter-plugins-dependencies
+glamaura_app/imperio_inca_ar/
+
+# Large binary web runtime & runtime uploads
+glamaura/app/canvaskit/
+glamaura/uploads/
+
+# Packages, drafts & secrets
+*.zip
+*.pem
+*.key
+*.env
+Guion_Exposicion_GlamAura.pdf

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <base href="/glamaura/app/">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="GlamAura - Belleza que te inspira. Tienda web y móvil de maquillaje, fragancias y cuidado facial en el Perú.">
+  <meta name="theme-color" content="#E61E76">
+
+  <!-- Open Graph / Redes sociales -->
+  <meta property="og:title" content="GlamAura — Belleza que te inspira">
+  <meta property="og:description" content="Maquillaje, fragancias, skincare y envíos a todo el Perú con seguimiento en vivo.">
+  <meta property="og:type" content="website">
+
+  <!-- iOS & PWA -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="GlamAura">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>GlamAura — Belleza que te inspira</title>
+  <link rel="manifest" href="manifest.json">
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      background: linear-gradient(160deg, #FFF0F6 0%, #FFD3E7 55%, #FFB7D9 100%);
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    }
+    #glam-loader {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      z-index: 9999;
+      transition: opacity 0.4s ease;
+    }
+    .glam-badge {
+      width: 84px;
+      height: 84px;
+      border-radius: 50%;
+      box-shadow: 0 12px 32px rgba(230, 30, 118, 0.35);
+      animation: pulse 1.5s ease-in-out infinite;
+      object-fit: cover;
+    }
+    .glam-title {
+      font-size: 26px;
+      font-weight: 800;
+      color: #6B0C37;
+      letter-spacing: 0.5px;
+    }
+    .glam-bar {
+      width: 180px;
+      height: 6px;
+      border-radius: 99px;
+      background: rgba(230, 30, 118, 0.18);
+      overflow: hidden;
+    }
+    .glam-bar::after {
+      content: '';
+      display: block;
+      width: 45%;
+      height: 100%;
+      border-radius: 99px;
+      background: linear-gradient(90deg, #FF5BA4, #E61E76);
+      animation: slide 1.2s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.06); }
+    }
+    @keyframes slide {
+      0% { transform: translateX(-100%); }
+      100% { transform: translateX(260%); }
+    }
+  </style>
+</head>
+<body>
+  <div id="glam-loader" aria-label="Cargando GlamAura">
+    <img class="glam-badge" src="icons/Icon-192.png" alt="GlamAura Logo">
+    <div class="glam-title">GlamAura</div>
+    <div class="glam-bar"></div>
+  </div>
+  <script>
+    window.addEventListener('flutter-first-frame', function () {
+      var el = document.getElementById('glam-loader');
+      if (el) { el.style.opacity = '0'; setTimeout(function () { el.remove(); }, 400); }
+    });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
